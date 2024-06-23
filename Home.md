@@ -1,3 +1,7 @@
+
+
+https://github.com/RamshaAhmed01/cost-calculator/assets/159632282/bf9ad880-8f9f-4ac6-901b-e8e296bba0bb
+
 Welcome to the cost-calculator wiki
 
 
